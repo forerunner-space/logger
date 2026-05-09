@@ -1,0 +1,13 @@
+.git/
+.idea/
+.codex/
+.agents/
+
+*.cover
+*.coverprofile
+coverage.out
+benchmark.out
+
+*.log
+*.tmp
+*.test
